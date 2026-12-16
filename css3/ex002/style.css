@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+h1{
+    margin: 10px;
+}
+
+ul{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    justify-items: stretch;
+    align-items: stretch;
+}
+
+li{
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+.selected{
+    background-color: rgb(73, 69, 65);
+    outline: 3px solid rgb(47, 47, 151);
+    outline-offset: -3px;
+}
